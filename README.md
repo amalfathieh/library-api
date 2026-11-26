@@ -6,7 +6,7 @@
 
 - PHP >= 8.2
 - Composer
-- SQLite (الافتراضي) أو MySQL/PostgreSQL
+- MySQL
 
 ## خطوات التشغيل
 
